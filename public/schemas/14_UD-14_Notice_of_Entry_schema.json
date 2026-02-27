@@ -1,0 +1,60 @@
+{
+  "form_id": "UD-14",
+  "form_name": "Notice of Entry",
+  "pdf_file": "14_UD-14_Notice_of_Entry.pdf",
+  "description": "Notice of Entry of Judgment of Divorce",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "judgment_date",
+      "type": "date",
+      "required": true,
+      "description": "Date judgment was entered"
+    },
+    {
+      "name": "served_by",
+      "type": "string",
+      "required": true,
+      "description": "Name of person serving notice"
+    },
+    {
+      "name": "date_served",
+      "type": "date",
+      "required": true,
+      "description": "Date notice was served"
+    },
+    {
+      "name": "service_method",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "personal",
+        "mail"
+      ],
+      "description": "Method of service"
+    }
+  ]
+}

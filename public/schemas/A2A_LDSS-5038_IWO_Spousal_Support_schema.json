@@ -1,0 +1,98 @@
+{
+  "form_id": "LDSS-5038",
+  "form_name": "Income Withholding Order - Spousal Support Only",
+  "pdf_file": "A2A_LDSS-5038_IWO_Spousal_Support.pdf",
+  "description": "Income Withholding Order for spousal support only",
+  "variables": [
+    {
+      "name": "sender_name",
+      "type": "string",
+      "required": true,
+      "description": "Sender name"
+    },
+    {
+      "name": "sender_address",
+      "type": "string",
+      "required": true,
+      "description": "Sender address"
+    },
+    {
+      "name": "order_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of IWO"
+    },
+    {
+      "name": "case_id",
+      "type": "string",
+      "required": true,
+      "description": "Court case/order identifier"
+    },
+    {
+      "name": "employee_obligor_name",
+      "type": "string",
+      "required": true,
+      "description": "Employee/Obligor name"
+    },
+    {
+      "name": "employee_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Employee SSN"
+    },
+    {
+      "name": "employer_name",
+      "type": "string",
+      "required": true,
+      "description": "Employer name"
+    },
+    {
+      "name": "employer_address",
+      "type": "string",
+      "required": true,
+      "description": "Employer address"
+    },
+    {
+      "name": "employer_fein",
+      "type": "string",
+      "required": true,
+      "description": "Employer FEIN"
+    },
+    {
+      "name": "spousal_support_amount",
+      "type": "number",
+      "required": true,
+      "description": "Spousal support amount per period"
+    },
+    {
+      "name": "spousal_support_arrears",
+      "type": "number",
+      "required": false,
+      "description": "Spousal support arrears"
+    },
+    {
+      "name": "payment_period",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "weekly",
+        "biweekly",
+        "semimonthly",
+        "monthly"
+      ],
+      "description": "Payment period"
+    },
+    {
+      "name": "payee_name",
+      "type": "string",
+      "required": true,
+      "description": "Payee name"
+    },
+    {
+      "name": "payee_address",
+      "type": "string",
+      "required": true,
+      "description": "Payee address"
+    }
+  ]
+}

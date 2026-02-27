@@ -1,0 +1,203 @@
+{
+  "form_id": "UD-2",
+  "form_name": "Verified Complaint",
+  "pdf_file": "02_UD-2_Verified_Complaint.pdf",
+  "description": "Verified complaint alleging grounds for divorce and requesting relief",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "residency_basis",
+      "type": "enum",
+      "required": true,
+      "description": "Basis for residency/jurisdiction",
+      "options": [
+        "A_two_years",
+        "B_one_year_married_in_NY",
+        "B_one_year_resided_as_married",
+        "C_cause_in_NY_one_year",
+        "D_both_NY_residents_cause_in_NY",
+        "E_cause_in_NY_plaintiff_resident_at_commencement"
+      ]
+    },
+    {
+      "name": "residency_party",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Which party satisfies residency requirement"
+    },
+    {
+      "name": "marriage_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of marriage (MM/DD/YYYY)"
+    },
+    {
+      "name": "marriage_city",
+      "type": "string",
+      "required": true,
+      "description": "City/Town/Village where marriage was performed"
+    },
+    {
+      "name": "marriage_county",
+      "type": "string",
+      "required": false,
+      "description": "County where marriage was performed"
+    },
+    {
+      "name": "marriage_state_country",
+      "type": "string",
+      "required": true,
+      "description": "State or Country where marriage was performed"
+    },
+    {
+      "name": "performed_by_clergy",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether marriage was performed by clergy/minister/ethical culture leader"
+    },
+    {
+      "name": "has_children",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether there are children of the marriage under 21"
+    },
+    {
+      "name": "number_of_children",
+      "type": "integer",
+      "required": false,
+      "description": "Number of children under 21"
+    },
+    {
+      "name": "children",
+      "type": "array",
+      "required": false,
+      "description": "List of children",
+      "items": {
+        "name": "string",
+        "date_of_birth": "date",
+        "ssn": "string",
+        "address": "string"
+      }
+    },
+    {
+      "name": "plaintiff_address",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's full address"
+    },
+    {
+      "name": "defendant_address",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's full address"
+    },
+    {
+      "name": "grounds_type",
+      "type": "enum",
+      "required": true,
+      "description": "Grounds for divorce under DRL \u00a7170",
+      "options": [
+        "cruel_inhuman_170_1",
+        "abandonment_170_2",
+        "imprisonment_170_3",
+        "adultery_170_4",
+        "living_apart_judgment_170_5",
+        "living_apart_agreement_170_6",
+        "irretrievable_breakdown_170_7"
+      ]
+    },
+    {
+      "name": "grounds_details",
+      "type": "string",
+      "required": false,
+      "description": "Specific details for the selected grounds"
+    },
+    {
+      "name": "barriers_to_remarriage",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "taken_all_steps",
+        "will_take_steps",
+        "defendant_waived"
+      ],
+      "description": "Status regarding barriers to remarriage (DRL \u00a7253)"
+    },
+    {
+      "name": "health_plan_plaintiff",
+      "type": "object",
+      "required": false,
+      "description": "Plaintiff's group health plan info",
+      "properties": {
+        "plan_name": "string",
+        "address": "string",
+        "id_number": "string",
+        "administrator": "string",
+        "coverage_type": "string"
+      }
+    },
+    {
+      "name": "health_plan_defendant",
+      "type": "object",
+      "required": false,
+      "description": "Defendant's group health plan info",
+      "properties": {
+        "plan_name": "string",
+        "address": "string",
+        "id_number": "string",
+        "administrator": "string",
+        "coverage_type": "string"
+      }
+    },
+    {
+      "name": "ancillary_relief",
+      "type": "string",
+      "required": false,
+      "description": "Additional relief requested"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    },
+    {
+      "name": "notary_info",
+      "type": "object",
+      "required": true,
+      "description": "Notary information",
+      "properties": {
+        "notary_name": "string",
+        "commission_expires": "date",
+        "date_sworn": "date"
+      }
+    }
+  ]
+}

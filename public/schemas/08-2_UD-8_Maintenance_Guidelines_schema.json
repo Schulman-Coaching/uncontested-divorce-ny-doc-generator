@@ -1,0 +1,90 @@
+{
+  "form_id": "UD-8(2)",
+  "form_name": "Maintenance Guidelines Worksheet",
+  "pdf_file": "08-2_UD-8_Maintenance_Guidelines.pdf",
+  "description": "Worksheet for calculating maintenance (alimony) per guidelines",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "plaintiff_annual_income",
+      "type": "number",
+      "required": true,
+      "description": "Plaintiff's annual income from UD-8(1)"
+    },
+    {
+      "name": "defendant_annual_income",
+      "type": "number",
+      "required": true,
+      "description": "Defendant's annual income from UD-8(1)"
+    },
+    {
+      "name": "maintenance_payor",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Which party is the maintenance payor"
+    },
+    {
+      "name": "has_children",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether there are children of the marriage"
+    },
+    {
+      "name": "payor_is_custodial_parent",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether payor pays child support to custodial parent"
+    },
+    {
+      "name": "marriage_duration_years",
+      "type": "number",
+      "required": true,
+      "description": "Duration of marriage in years"
+    },
+    {
+      "name": "date_action_commenced",
+      "type": "date",
+      "required": true,
+      "description": "Date divorce action was commenced"
+    },
+    {
+      "name": "adjustment_factors_requested",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether court adjustment of maintenance is requested"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

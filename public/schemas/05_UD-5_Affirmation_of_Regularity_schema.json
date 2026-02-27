@@ -1,0 +1,82 @@
+{
+  "form_id": "UD-5",
+  "form_name": "Affirmation of Regularity",
+  "pdf_file": "05_UD-5_Affirmation_of_Regularity.pdf",
+  "description": "Affirmation that all procedural requirements have been met",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "affirmer_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of person affirming"
+    },
+    {
+      "name": "affirmer_is",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "attorney"
+      ],
+      "description": "Whether affirmer is plaintiff or attorney"
+    },
+    {
+      "name": "summons_type",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "summons_with_notice",
+        "summons_and_complaint"
+      ],
+      "description": "Type of summons served"
+    },
+    {
+      "name": "service_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of service on defendant"
+    },
+    {
+      "name": "defendant_appeared",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether defendant has appeared"
+    },
+    {
+      "name": "defendant_in_default",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether defendant is in default"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

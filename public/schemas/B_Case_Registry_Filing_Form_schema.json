@@ -1,0 +1,80 @@
+{
+  "form_id": "CASE_REGISTRY",
+  "form_name": "NY State Case Registry Filing Form",
+  "pdf_file": "B_Case_Registry_Filing_Form.pdf",
+  "description": "New York State Case Registry Filing Form",
+  "variables": [
+    {
+      "name": "court_name",
+      "type": "string",
+      "required": true,
+      "description": "Court name (Supreme Court)"
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County name"
+    },
+    {
+      "name": "docket_number",
+      "type": "string",
+      "required": true,
+      "description": "Docket/Case number"
+    },
+    {
+      "name": "order_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of order"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff/Petitioner name"
+    },
+    {
+      "name": "plaintiff_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff SSN"
+    },
+    {
+      "name": "plaintiff_dob",
+      "type": "date",
+      "required": true,
+      "description": "Plaintiff DOB"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Defendant/Respondent name"
+    },
+    {
+      "name": "defendant_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Defendant SSN"
+    },
+    {
+      "name": "defendant_dob",
+      "type": "date",
+      "required": true,
+      "description": "Defendant DOB"
+    },
+    {
+      "name": "child_support_amount",
+      "type": "number",
+      "required": false,
+      "description": "Child support amount"
+    },
+    {
+      "name": "spousal_support_amount",
+      "type": "number",
+      "required": false,
+      "description": "Spousal support amount"
+    }
+  ]
+}

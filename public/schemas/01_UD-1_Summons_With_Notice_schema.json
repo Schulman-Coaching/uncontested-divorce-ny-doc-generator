@@ -1,0 +1,108 @@
+{
+  "form_id": "UD-1",
+  "form_name": "Summons With Notice",
+  "pdf_file": "01_UD-1_Summons_With_Notice.pdf",
+  "description": "Initial summons served on defendant with notice of divorce action",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "date_summons_filed",
+      "type": "date",
+      "required": true,
+      "description": "Date summons was filed"
+    },
+    {
+      "name": "venue_basis",
+      "type": "string",
+      "required": true,
+      "description": "Basis of venue (e.g., plaintiff/defendant residence)"
+    },
+    {
+      "name": "filed_by",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "attorney"
+      ],
+      "description": "Whether filed by plaintiff pro se or attorney"
+    },
+    {
+      "name": "attorney_name",
+      "type": "string",
+      "required": false,
+      "description": "Attorney name (if represented)"
+    },
+    {
+      "name": "attorney_address",
+      "type": "string",
+      "required": false,
+      "description": "Attorney address"
+    },
+    {
+      "name": "attorney_phone",
+      "type": "string",
+      "required": false,
+      "description": "Attorney phone number"
+    },
+    {
+      "name": "grounds_drl_subdivision",
+      "type": "string",
+      "required": true,
+      "description": "DRL \u00a7170 subdivision number for grounds"
+    },
+    {
+      "name": "grounds_description",
+      "type": "string",
+      "required": true,
+      "description": "Description of grounds for divorce"
+    },
+    {
+      "name": "ancillary_relief",
+      "type": "string",
+      "required": false,
+      "description": "Nature of any ancillary or additional relief requested"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date the summons is signed"
+    },
+    {
+      "name": "plaintiff_address",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's full address"
+    },
+    {
+      "name": "defendant_address",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's full address"
+    }
+  ]
+}

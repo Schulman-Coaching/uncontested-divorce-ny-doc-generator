@@ -1,0 +1,65 @@
+{
+  "form_id": "UD-4a",
+  "form_name": "Affirmation of Service - Barriers to Remarriage",
+  "pdf_file": "04a_UD-4a_Affirmation_Service_Barriers.pdf",
+  "description": "Affirmation of service of sworn statement regarding barriers",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "server_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of person who served"
+    },
+    {
+      "name": "service_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of service"
+    },
+    {
+      "name": "service_method",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "personal_delivery",
+        "mail"
+      ],
+      "description": "Method of service"
+    },
+    {
+      "name": "notary_info",
+      "type": "object",
+      "required": true,
+      "description": "Notary information",
+      "properties": {
+        "notary_name": "string",
+        "commission_expires": "date",
+        "date_sworn": "date"
+      }
+    }
+  ]
+}

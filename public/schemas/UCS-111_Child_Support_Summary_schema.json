@@ -1,0 +1,78 @@
+{
+  "form_id": "UCS-111",
+  "form_name": "Child Support Summary Form",
+  "pdf_file": "UCS-111_Child_Support_Summary.pdf",
+  "description": "UCS-111 Child Support Summary Form for court records",
+  "variables": [
+    {
+      "name": "court_type",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "supreme",
+        "family"
+      ],
+      "description": "Court type"
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County"
+    },
+    {
+      "name": "docket_index_number",
+      "type": "string",
+      "required": true,
+      "description": "Docket/Index number"
+    },
+    {
+      "name": "judge_name",
+      "type": "string",
+      "required": true,
+      "description": "Judge/Referee name"
+    },
+    {
+      "name": "petitioner_plaintiff",
+      "type": "string",
+      "required": true,
+      "description": "Petitioner/Plaintiff name"
+    },
+    {
+      "name": "respondent_defendant",
+      "type": "string",
+      "required": true,
+      "description": "Respondent/Defendant name"
+    },
+    {
+      "name": "payor_parent",
+      "type": "string",
+      "required": true,
+      "description": "Parent ordered to pay"
+    },
+    {
+      "name": "number_of_children",
+      "type": "integer",
+      "required": true,
+      "description": "Number of children covered"
+    },
+    {
+      "name": "combined_parental_income",
+      "type": "number",
+      "required": true,
+      "description": "Combined parental income"
+    },
+    {
+      "name": "basic_child_support_obligation",
+      "type": "number",
+      "required": true,
+      "description": "Basic child support obligation"
+    },
+    {
+      "name": "order_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of order"
+    }
+  ]
+}

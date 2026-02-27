@@ -1,0 +1,72 @@
+{
+  "form_id": "WAIVER_SERVICE",
+  "form_name": "Affirmation of Service of Proposed Waiver Order",
+  "pdf_file": "F_Affirmation_Service_Waiver.pdf",
+  "description": "Affirmation of Service of Proposed Order for Waiver of Court Costs",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "rji_number",
+      "type": "string",
+      "required": false,
+      "description": "RJI Number"
+    },
+    {
+      "name": "affirmer_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of affirmer"
+    },
+    {
+      "name": "date_served",
+      "type": "date",
+      "required": true,
+      "description": "Date documents served"
+    },
+    {
+      "name": "service_method",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "mail",
+        "personal"
+      ],
+      "description": "Method of service"
+    },
+    {
+      "name": "served_on_address",
+      "type": "string",
+      "required": true,
+      "description": "Address where served"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

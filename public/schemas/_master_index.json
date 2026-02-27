@@ -1,0 +1,257 @@
+{
+  "title": "NY Uncontested Divorce Document Generator - Form Schemas",
+  "version": "1.0",
+  "source_document": "COMPOSITE-UNCONTESTED-DIVORCE-FORMS.pdf",
+  "revision_date": "2026-01-20",
+  "total_forms": 31,
+  "forms": {
+    "UD-1": {
+      "form_name": "Summons With Notice",
+      "pdf_file": "01_UD-1_Summons_With_Notice.pdf",
+      "description": "Initial summons served on defendant with notice of divorce action",
+      "required_variables_count": 12,
+      "optional_variables_count": 4,
+      "schema_file": "01_UD-1_Summons_With_Notice_schema.json"
+    },
+    "UD-1a": {
+      "form_name": "Summons",
+      "pdf_file": "01a_UD-1a_Summons.pdf",
+      "description": "Summons to be served with Verified Complaint",
+      "required_variables_count": 10,
+      "optional_variables_count": 3,
+      "schema_file": "01a_UD-1a_Summons_schema.json"
+    },
+    "UD-2": {
+      "form_name": "Verified Complaint",
+      "pdf_file": "02_UD-2_Verified_Complaint.pdf",
+      "description": "Verified complaint alleging grounds for divorce and requesting relief",
+      "required_variables_count": 17,
+      "optional_variables_count": 7,
+      "schema_file": "02_UD-2_Verified_Complaint_schema.json"
+    },
+    "UD-3": {
+      "form_name": "Affirmation of Service",
+      "pdf_file": "03_UD-3_Affirmation_of_Service.pdf",
+      "description": "Affirmation that summons/complaint was properly served on defendant",
+      "required_variables_count": 15,
+      "optional_variables_count": 0,
+      "schema_file": "03_UD-3_Affirmation_of_Service_schema.json"
+    },
+    "UD-4": {
+      "form_name": "Sworn Statement of Removal of Barriers to Remarriage",
+      "pdf_file": "04_UD-4_Sworn_Statement_Barriers.pdf",
+      "description": "Sworn statement regarding barriers to remarriage (DRL \u00a7253)",
+      "required_variables_count": 11,
+      "optional_variables_count": 0,
+      "schema_file": "04_UD-4_Sworn_Statement_Barriers_schema.json"
+    },
+    "UD-4a": {
+      "form_name": "Affirmation of Service - Barriers to Remarriage",
+      "pdf_file": "04a_UD-4a_Affirmation_Service_Barriers.pdf",
+      "description": "Affirmation of service of sworn statement regarding barriers",
+      "required_variables_count": 8,
+      "optional_variables_count": 0,
+      "schema_file": "04a_UD-4a_Affirmation_Service_Barriers_schema.json"
+    },
+    "UD-5": {
+      "form_name": "Affirmation of Regularity",
+      "pdf_file": "05_UD-5_Affirmation_of_Regularity.pdf",
+      "description": "Affirmation that all procedural requirements have been met",
+      "required_variables_count": 11,
+      "optional_variables_count": 0,
+      "schema_file": "05_UD-5_Affirmation_of_Regularity_schema.json"
+    },
+    "UD-6": {
+      "form_name": "Sworn Affirmation of Plaintiff",
+      "pdf_file": "06_UD-6_Sworn_Affirmation_Plaintiff.pdf",
+      "description": "Plaintiff's sworn affirmation with all case details",
+      "required_variables_count": 22,
+      "optional_variables_count": 14,
+      "schema_file": "06_UD-6_Sworn_Affirmation_Plaintiff_schema.json"
+    },
+    "UD-7": {
+      "form_name": "Affirmation of Defendant",
+      "pdf_file": "07_UD-7_Affirmation_of_Defendant.pdf",
+      "description": "Defendant's affirmation consenting to divorce or waiving rights",
+      "required_variables_count": 13,
+      "optional_variables_count": 3,
+      "schema_file": "07_UD-7_Affirmation_of_Defendant_schema.json"
+    },
+    "UD-8-1": {
+      "form_name": "Annual Income Worksheet",
+      "pdf_file": "08-1_UD-8_Annual_Income_Worksheet.pdf",
+      "description": "Worksheet for calculating annual income of both parties",
+      "required_variables_count": 7,
+      "optional_variables_count": 0,
+      "schema_file": "08-1_UD-8_Annual_Income_Worksheet_schema.json"
+    },
+    "UD-8-2": {
+      "form_name": "Maintenance Guidelines Worksheet",
+      "pdf_file": "08-2_UD-8_Maintenance_Guidelines.pdf",
+      "description": "Worksheet for calculating maintenance (alimony) per guidelines",
+      "required_variables_count": 11,
+      "optional_variables_count": 2,
+      "schema_file": "08-2_UD-8_Maintenance_Guidelines_schema.json"
+    },
+    "UD-8-3": {
+      "form_name": "Child Support Worksheet",
+      "pdf_file": "08-3_UD-8_Child_Support_Worksheet.pdf",
+      "description": "Worksheet for calculating child support obligations",
+      "required_variables_count": 10,
+      "optional_variables_count": 6,
+      "schema_file": "08-3_UD-8_Child_Support_Worksheet_schema.json"
+    },
+    "UD-8a": {
+      "form_name": "Support Collection Unit Information Sheet",
+      "pdf_file": "08a_UD-8a_Support_Collection_Unit.pdf",
+      "description": "Information sheet for Support Collection Unit",
+      "required_variables_count": 11,
+      "optional_variables_count": 2,
+      "schema_file": "08a_UD-8a_Support_Collection_Unit_schema.json"
+    },
+    "UD-8b": {
+      "form_name": "Qualified Medical Child Support Order (QMCSO)",
+      "pdf_file": "08b_UD-8b_QMCSO.pdf",
+      "description": "Order for medical/dental insurance coverage for children",
+      "required_variables_count": 11,
+      "optional_variables_count": 0,
+      "schema_file": "08b_UD-8b_QMCSO_schema.json"
+    },
+    "UD-9": {
+      "form_name": "Note of Issue",
+      "pdf_file": "09_UD-9_Note_of_Issue.pdf",
+      "description": "Note of Issue for uncontested divorce",
+      "required_variables_count": 9,
+      "optional_variables_count": 2,
+      "schema_file": "09_UD-9_Note_of_Issue_schema.json"
+    },
+    "UD-10": {
+      "form_name": "Findings of Fact and Conclusions of Law",
+      "pdf_file": "10_UD-10_Findings_of_Fact.pdf",
+      "description": "Court's findings of fact and conclusions of law",
+      "required_variables_count": 17,
+      "optional_variables_count": 11,
+      "schema_file": "10_UD-10_Findings_of_Fact_schema.json"
+    },
+    "UD-11": {
+      "form_name": "Judgment of Divorce",
+      "pdf_file": "11_UD-11_Judgment_of_Divorce.pdf",
+      "description": "Final Judgment of Divorce dissolving the marriage",
+      "required_variables_count": 16,
+      "optional_variables_count": 19,
+      "schema_file": "11_UD-11_Judgment_of_Divorce_schema.json"
+    },
+    "UD-12": {
+      "form_name": "Part 130 Certification",
+      "pdf_file": "12_UD-12_Part_130_Certification.pdf",
+      "description": "Certification under Part 130 of the Rules of Court",
+      "required_variables_count": 7,
+      "optional_variables_count": 0,
+      "schema_file": "12_UD-12_Part_130_Certification_schema.json"
+    },
+    "UD-13": {
+      "form_name": "Request for Judicial Intervention (RJI)",
+      "pdf_file": "13_UD-13_RJI.pdf",
+      "description": "Request for Judicial Intervention to assign judge",
+      "required_variables_count": 9,
+      "optional_variables_count": 4,
+      "schema_file": "13_UD-13_RJI_schema.json"
+    },
+    "UD-14": {
+      "form_name": "Notice of Entry",
+      "pdf_file": "14_UD-14_Notice_of_Entry.pdf",
+      "description": "Notice of Entry of Judgment of Divorce",
+      "required_variables_count": 8,
+      "optional_variables_count": 0,
+      "schema_file": "14_UD-14_Notice_of_Entry_schema.json"
+    },
+    "UD-15": {
+      "form_name": "Affirmation of Service of Judgment of Divorce",
+      "pdf_file": "15_Affirmation_Service_Judgment.pdf",
+      "description": "Affirmation of service by mail of Judgment of Divorce with Notice of Entry",
+      "required_variables_count": 10,
+      "optional_variables_count": 1,
+      "schema_file": "15_Affirmation_Service_Judgment_schema.json"
+    },
+    "CERT_DISSOLUTION": {
+      "form_name": "Certificate of Dissolution of Marriage",
+      "pdf_file": "15_Certificate_Dissolution.pdf",
+      "description": "NYS Department of Health Certificate of Dissolution of Marriage",
+      "required_variables_count": 17,
+      "optional_variables_count": 6,
+      "schema_file": "15_Certificate_Dissolution_schema.json"
+    },
+    "UCS-111": {
+      "form_name": "Child Support Summary Form",
+      "pdf_file": "UCS-111_Child_Support_Summary.pdf",
+      "description": "UCS-111 Child Support Summary Form for court records",
+      "required_variables_count": 11,
+      "optional_variables_count": 0,
+      "schema_file": "UCS-111_Child_Support_Summary_schema.json"
+    },
+    "LDSS-5037": {
+      "form_name": "Income Withholding Order - Child/Combined Support",
+      "pdf_file": "A2_LDSS-5037_IWO_Child_Support.pdf",
+      "description": "Income Withholding Order for child support or combined child and spousal support (Non-IV-D)",
+      "required_variables_count": 12,
+      "optional_variables_count": 4,
+      "schema_file": "A2_LDSS-5037_IWO_Child_Support_schema.json"
+    },
+    "LDSS-5038": {
+      "form_name": "Income Withholding Order - Spousal Support Only",
+      "pdf_file": "A2A_LDSS-5038_IWO_Spousal_Support.pdf",
+      "description": "Income Withholding Order for spousal support only",
+      "required_variables_count": 13,
+      "optional_variables_count": 1,
+      "schema_file": "A2A_LDSS-5038_IWO_Spousal_Support_schema.json"
+    },
+    "CASE_REGISTRY": {
+      "form_name": "NY State Case Registry Filing Form",
+      "pdf_file": "B_Case_Registry_Filing_Form.pdf",
+      "description": "New York State Case Registry Filing Form",
+      "required_variables_count": 10,
+      "optional_variables_count": 2,
+      "schema_file": "B_Case_Registry_Filing_Form_schema.json"
+    },
+    "NOTICE_SETTLEMENT": {
+      "form_name": "Notice of Settlement",
+      "pdf_file": "C_Notice_of_Settlement.pdf",
+      "description": "Notice of Settlement for proposed judgment",
+      "required_variables_count": 8,
+      "optional_variables_count": 0,
+      "schema_file": "C_Notice_of_Settlement_schema.json"
+    },
+    "WAIVER_ORDER": {
+      "form_name": "Order for Waiver of Court Costs",
+      "pdf_file": "D_Order_Waiver_Court_Costs.pdf",
+      "description": "Order for Waiver of Court Costs, Fees and Expenses",
+      "required_variables_count": 9,
+      "optional_variables_count": 0,
+      "schema_file": "D_Order_Waiver_Court_Costs_schema.json"
+    },
+    "WAIVER_AFFIRMATION": {
+      "form_name": "Affirmation in Support of Waiver Application",
+      "pdf_file": "E_Affirmation_Support_Waiver.pdf",
+      "description": "Affirmation in Support of Application for Waiver of Court Costs, Fees, and Expenses",
+      "required_variables_count": 11,
+      "optional_variables_count": 1,
+      "schema_file": "E_Affirmation_Support_Waiver_schema.json"
+    },
+    "WAIVER_SERVICE": {
+      "form_name": "Affirmation of Service of Proposed Waiver Order",
+      "pdf_file": "F_Affirmation_Service_Waiver.pdf",
+      "description": "Affirmation of Service of Proposed Order for Waiver of Court Costs",
+      "required_variables_count": 9,
+      "optional_variables_count": 1,
+      "schema_file": "F_Affirmation_Service_Waiver_schema.json"
+    },
+    "DRL_255": {
+      "form_name": "DRL 255 Addendum",
+      "pdf_file": "G_DRL_255_Addendum.pdf",
+      "description": "Addendum to Stipulation of Settlement/Agreement regarding health insurance (DRL \u00a7255(2))",
+      "required_variables_count": 7,
+      "optional_variables_count": 0,
+      "schema_file": "G_DRL_255_Addendum_schema.json"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "form_id": "NOTICE_SETTLEMENT",
+  "form_name": "Notice of Settlement",
+  "pdf_file": "C_Notice_of_Settlement.pdf",
+  "description": "Notice of Settlement for proposed judgment",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "settlement_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of settlement"
+    },
+    {
+      "name": "documents_annexed",
+      "type": "array",
+      "required": true,
+      "description": "List of annexed documents",
+      "items": {
+        "type": "string"
+      }
+    },
+    {
+      "name": "opposing_party_address",
+      "type": "string",
+      "required": true,
+      "description": "Address for service of notice"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

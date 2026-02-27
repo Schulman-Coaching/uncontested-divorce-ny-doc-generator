@@ -1,0 +1,90 @@
+{
+  "form_id": "UD-1a",
+  "form_name": "Summons",
+  "pdf_file": "01a_UD-1a_Summons.pdf",
+  "description": "Summons to be served with Verified Complaint",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "date_summons_filed",
+      "type": "date",
+      "required": true,
+      "description": "Date summons was filed"
+    },
+    {
+      "name": "venue_basis",
+      "type": "string",
+      "required": true,
+      "description": "Basis of venue"
+    },
+    {
+      "name": "filed_by",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "attorney"
+      ],
+      "description": "Filed by plaintiff or attorney"
+    },
+    {
+      "name": "attorney_name",
+      "type": "string",
+      "required": false,
+      "description": "Attorney name"
+    },
+    {
+      "name": "attorney_address",
+      "type": "string",
+      "required": false,
+      "description": "Attorney address"
+    },
+    {
+      "name": "attorney_phone",
+      "type": "string",
+      "required": false,
+      "description": "Attorney phone"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    },
+    {
+      "name": "plaintiff_address",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's full address"
+    },
+    {
+      "name": "defendant_address",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's full address"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "form_id": "UD-8b",
+  "form_name": "Qualified Medical Child Support Order (QMCSO)",
+  "pdf_file": "08b_UD-8b_QMCSO.pdf",
+  "description": "Order for medical/dental insurance coverage for children",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "court_part",
+      "type": "string",
+      "required": true,
+      "description": "Court part number"
+    },
+    {
+      "name": "courthouse_location",
+      "type": "string",
+      "required": true,
+      "description": "Courthouse location"
+    },
+    {
+      "name": "judge_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of presiding judge/referee"
+    },
+    {
+      "name": "obligor_parent",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Parent obligated to provide insurance"
+    },
+    {
+      "name": "children",
+      "type": "array",
+      "required": true,
+      "description": "Children to be covered",
+      "items": {
+        "name": "string",
+        "dob": "date",
+        "ssn": "string",
+        "address": "string"
+      }
+    },
+    {
+      "name": "health_plan",
+      "type": "object",
+      "required": true,
+      "description": "Health plan details",
+      "properties": {
+        "name": "string",
+        "address": "string",
+        "id_number": "string",
+        "administrator": "string",
+        "coverage_type": "string"
+      }
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date order signed"
+    }
+  ]
+}

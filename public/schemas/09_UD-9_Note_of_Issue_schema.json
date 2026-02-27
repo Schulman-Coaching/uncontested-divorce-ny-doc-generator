@@ -1,0 +1,80 @@
+{
+  "form_id": "UD-9",
+  "form_name": "Note of Issue",
+  "pdf_file": "09_UD-9_Note_of_Issue.pdf",
+  "description": "Note of Issue for uncontested divorce",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "calendar_number",
+      "type": "string",
+      "required": false,
+      "description": "Calendar number"
+    },
+    {
+      "name": "filed_by",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant",
+        "attorney_plaintiff",
+        "attorney_defendant"
+      ],
+      "description": "Who filed the note"
+    },
+    {
+      "name": "filer_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of filer"
+    },
+    {
+      "name": "filer_address",
+      "type": "string",
+      "required": true,
+      "description": "Address of filer"
+    },
+    {
+      "name": "filer_phone",
+      "type": "string",
+      "required": true,
+      "description": "Phone of filer"
+    },
+    {
+      "name": "filer_email",
+      "type": "string",
+      "required": false,
+      "description": "Email of filer"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

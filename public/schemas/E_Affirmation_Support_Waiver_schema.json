@@ -1,0 +1,80 @@
+{
+  "form_id": "WAIVER_AFFIRMATION",
+  "form_name": "Affirmation in Support of Waiver Application",
+  "pdf_file": "E_Affirmation_Support_Waiver.pdf",
+  "description": "Affirmation in Support of Application for Waiver of Court Costs, Fees, and Expenses",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "applicant_name",
+      "type": "string",
+      "required": true,
+      "description": "Applicant name"
+    },
+    {
+      "name": "applicant_address",
+      "type": "string",
+      "required": true,
+      "description": "Applicant address"
+    },
+    {
+      "name": "monthly_income",
+      "type": "number",
+      "required": true,
+      "description": "Monthly income"
+    },
+    {
+      "name": "monthly_expenses",
+      "type": "number",
+      "required": true,
+      "description": "Monthly expenses"
+    },
+    {
+      "name": "receives_public_assistance",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether receiving public assistance"
+    },
+    {
+      "name": "assistance_type",
+      "type": "string",
+      "required": false,
+      "description": "Type of public assistance"
+    },
+    {
+      "name": "unable_to_pay",
+      "type": "boolean",
+      "required": true,
+      "description": "Unable to pay court costs"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

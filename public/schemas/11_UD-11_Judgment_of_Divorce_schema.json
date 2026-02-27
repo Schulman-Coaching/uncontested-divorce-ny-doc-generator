@@ -1,0 +1,255 @@
+{
+  "form_id": "UD-11",
+  "form_name": "Judgment of Divorce",
+  "pdf_file": "11_UD-11_Judgment_of_Divorce.pdf",
+  "description": "Final Judgment of Divorce dissolving the marriage",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "plaintiff_address",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's full address"
+    },
+    {
+      "name": "defendant_address",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's full address"
+    },
+    {
+      "name": "plaintiff_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's Social Security Number"
+    },
+    {
+      "name": "defendant_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's Social Security Number"
+    },
+    {
+      "name": "court_part",
+      "type": "string",
+      "required": true,
+      "description": "Matrimonial/IAS Part"
+    },
+    {
+      "name": "courthouse_location",
+      "type": "string",
+      "required": true,
+      "description": "Courthouse location"
+    },
+    {
+      "name": "hearing_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of hearing/decision"
+    },
+    {
+      "name": "judge_name",
+      "type": "string",
+      "required": true,
+      "description": "Presiding Justice/Referee"
+    },
+    {
+      "name": "movant",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff_pro_se",
+        "attorney_for_plaintiff"
+      ],
+      "description": "Who moves for judgment"
+    },
+    {
+      "name": "movant_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of movant"
+    },
+    {
+      "name": "grounds_finding",
+      "type": "string",
+      "required": true,
+      "description": "Court's finding on grounds"
+    },
+    {
+      "name": "has_children",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether there are children of the marriage under 21"
+    },
+    {
+      "name": "number_of_children",
+      "type": "integer",
+      "required": false,
+      "description": "Number of children under 21"
+    },
+    {
+      "name": "children",
+      "type": "array",
+      "required": false,
+      "description": "List of children",
+      "items": {
+        "name": "string",
+        "date_of_birth": "date",
+        "ssn": "string",
+        "address": "string"
+      }
+    },
+    {
+      "name": "custody_to",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "plaintiff",
+        "defendant",
+        "joint",
+        "third_party"
+      ],
+      "description": "Who receives custody"
+    },
+    {
+      "name": "visitation_terms",
+      "type": "string",
+      "required": false,
+      "description": "Visitation terms"
+    },
+    {
+      "name": "child_support_amount",
+      "type": "number",
+      "required": false,
+      "description": "Child support amount"
+    },
+    {
+      "name": "child_support_period",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "week",
+        "biweekly",
+        "month"
+      ],
+      "description": "Child support payment period"
+    },
+    {
+      "name": "child_support_payor",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Who pays child support"
+    },
+    {
+      "name": "maintenance_amount",
+      "type": "number",
+      "required": false,
+      "description": "Maintenance/alimony amount"
+    },
+    {
+      "name": "maintenance_period",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "week",
+        "biweekly",
+        "month"
+      ],
+      "description": "Maintenance payment period"
+    },
+    {
+      "name": "maintenance_payor",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Who pays maintenance"
+    },
+    {
+      "name": "maintenance_duration",
+      "type": "string",
+      "required": false,
+      "description": "Duration of maintenance"
+    },
+    {
+      "name": "settlement_agreement_date",
+      "type": "date",
+      "required": false,
+      "description": "Date of settlement agreement (if applicable)"
+    },
+    {
+      "name": "settlement_incorporated",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether settlement agreement is incorporated"
+    },
+    {
+      "name": "resume_prior_surname",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether party resumes prior surname"
+    },
+    {
+      "name": "prior_surname",
+      "type": "string",
+      "required": false,
+      "description": "Prior surname"
+    },
+    {
+      "name": "which_party_resumes",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ]
+    },
+    {
+      "name": "income_deduction_order",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether income deduction order is issued"
+    },
+    {
+      "name": "qdro_required",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether QDRO is required"
+    },
+    {
+      "name": "health_insurance_provisions",
+      "type": "string",
+      "required": false,
+      "description": "Health insurance provisions"
+    }
+  ]
+}

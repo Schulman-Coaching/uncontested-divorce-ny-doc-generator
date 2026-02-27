@@ -1,0 +1,62 @@
+{
+  "form_id": "WAIVER_ORDER",
+  "form_name": "Order for Waiver of Court Costs",
+  "pdf_file": "D_Order_Waiver_Court_Costs.pdf",
+  "description": "Order for Waiver of Court Costs, Fees and Expenses",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "courthouse_location",
+      "type": "string",
+      "required": true,
+      "description": "Courthouse location"
+    },
+    {
+      "name": "hearing_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of hearing"
+    },
+    {
+      "name": "judge_name",
+      "type": "string",
+      "required": true,
+      "description": "Presiding judge name"
+    },
+    {
+      "name": "applicant_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of applicant for waiver"
+    },
+    {
+      "name": "opposing_party_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of opposing party"
+    }
+  ]
+}

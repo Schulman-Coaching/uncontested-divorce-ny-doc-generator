@@ -1,0 +1,221 @@
+{
+  "form_id": "UD-10",
+  "form_name": "Findings of Fact and Conclusions of Law",
+  "pdf_file": "10_UD-10_Findings_of_Fact.pdf",
+  "description": "Court's findings of fact and conclusions of law",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "court_part",
+      "type": "string",
+      "required": true,
+      "description": "Matrimonial/IAS Part"
+    },
+    {
+      "name": "courthouse_location",
+      "type": "string",
+      "required": true,
+      "description": "Courthouse location"
+    },
+    {
+      "name": "hearing_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of hearing"
+    },
+    {
+      "name": "judge_name",
+      "type": "string",
+      "required": true,
+      "description": "Presiding Justice/Referee"
+    },
+    {
+      "name": "residency_basis",
+      "type": "enum",
+      "required": true,
+      "description": "Basis for residency/jurisdiction",
+      "options": [
+        "A_two_years",
+        "B_one_year_married_in_NY",
+        "B_one_year_resided_as_married",
+        "C_cause_in_NY_one_year",
+        "D_both_NY_residents_cause_in_NY",
+        "E_cause_in_NY_plaintiff_resident_at_commencement"
+      ]
+    },
+    {
+      "name": "residency_party",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Which party satisfies residency requirement"
+    },
+    {
+      "name": "marriage_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of marriage (MM/DD/YYYY)"
+    },
+    {
+      "name": "marriage_city",
+      "type": "string",
+      "required": true,
+      "description": "City/Town/Village where marriage was performed"
+    },
+    {
+      "name": "marriage_county",
+      "type": "string",
+      "required": false,
+      "description": "County where marriage was performed"
+    },
+    {
+      "name": "marriage_state_country",
+      "type": "string",
+      "required": true,
+      "description": "State or Country where marriage was performed"
+    },
+    {
+      "name": "performed_by_clergy",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether marriage was performed by clergy/minister/ethical culture leader"
+    },
+    {
+      "name": "has_children",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether there are children of the marriage under 21"
+    },
+    {
+      "name": "number_of_children",
+      "type": "integer",
+      "required": false,
+      "description": "Number of children under 21"
+    },
+    {
+      "name": "children",
+      "type": "array",
+      "required": false,
+      "description": "List of children",
+      "items": {
+        "name": "string",
+        "date_of_birth": "date",
+        "ssn": "string",
+        "address": "string"
+      }
+    },
+    {
+      "name": "grounds_type",
+      "type": "enum",
+      "required": true,
+      "description": "Grounds for divorce under DRL \u00a7170",
+      "options": [
+        "cruel_inhuman_170_1",
+        "abandonment_170_2",
+        "imprisonment_170_3",
+        "adultery_170_4",
+        "living_apart_judgment_170_5",
+        "living_apart_agreement_170_6",
+        "irretrievable_breakdown_170_7"
+      ]
+    },
+    {
+      "name": "grounds_details",
+      "type": "string",
+      "required": false,
+      "description": "Specific details for the selected grounds"
+    },
+    {
+      "name": "barriers_sworn_statement",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether DRL \u00a7253 sworn statement was served"
+    },
+    {
+      "name": "maintenance_awarded",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether maintenance is awarded"
+    },
+    {
+      "name": "maintenance_details",
+      "type": "object",
+      "required": false,
+      "description": "Maintenance award details",
+      "properties": {
+        "payor": "string",
+        "payee": "string",
+        "amount": "number",
+        "period": "string",
+        "duration": "string",
+        "guideline_amount": "number"
+      }
+    },
+    {
+      "name": "child_support_details",
+      "type": "object",
+      "required": false,
+      "description": "Child support details",
+      "properties": {
+        "payor": "string",
+        "amount": "number",
+        "period": "string",
+        "combined_parental_income": "number",
+        "percentage": "number"
+      }
+    },
+    {
+      "name": "equitable_distribution",
+      "type": "string",
+      "required": false,
+      "description": "Property distribution details"
+    },
+    {
+      "name": "resume_prior_surname",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether party resumes prior surname"
+    },
+    {
+      "name": "prior_surname",
+      "type": "string",
+      "required": false,
+      "description": "Prior surname"
+    },
+    {
+      "name": "which_party_resumes",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "form_id": "CERT_DISSOLUTION",
+  "form_name": "Certificate of Dissolution of Marriage",
+  "pdf_file": "15_Certificate_Dissolution.pdf",
+  "description": "NYS Department of Health Certificate of Dissolution of Marriage",
+  "variables": [
+    {
+      "name": "plaintiff_name_first",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff first name"
+    },
+    {
+      "name": "plaintiff_name_middle",
+      "type": "string",
+      "required": false,
+      "description": "Plaintiff middle name"
+    },
+    {
+      "name": "plaintiff_name_last",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff last name"
+    },
+    {
+      "name": "plaintiff_birth_name",
+      "type": "string",
+      "required": false,
+      "description": "Plaintiff birth name if different"
+    },
+    {
+      "name": "plaintiff_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff SSN"
+    },
+    {
+      "name": "plaintiff_dob",
+      "type": "date",
+      "required": true,
+      "description": "Plaintiff DOB"
+    },
+    {
+      "name": "plaintiff_birthplace",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff birthplace"
+    },
+    {
+      "name": "plaintiff_residence",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff residence at time of decree"
+    },
+    {
+      "name": "defendant_name_first",
+      "type": "string",
+      "required": true,
+      "description": "Defendant first name"
+    },
+    {
+      "name": "defendant_name_middle",
+      "type": "string",
+      "required": false,
+      "description": "Defendant middle name"
+    },
+    {
+      "name": "defendant_name_last",
+      "type": "string",
+      "required": true,
+      "description": "Defendant last name"
+    },
+    {
+      "name": "defendant_birth_name",
+      "type": "string",
+      "required": false,
+      "description": "Defendant birth name if different"
+    },
+    {
+      "name": "defendant_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Defendant SSN"
+    },
+    {
+      "name": "defendant_dob",
+      "type": "date",
+      "required": true,
+      "description": "Defendant DOB"
+    },
+    {
+      "name": "defendant_birthplace",
+      "type": "string",
+      "required": true,
+      "description": "Defendant birthplace"
+    },
+    {
+      "name": "defendant_residence",
+      "type": "string",
+      "required": true,
+      "description": "Defendant residence at time of decree"
+    },
+    {
+      "name": "marriage_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of marriage"
+    },
+    {
+      "name": "marriage_place",
+      "type": "string",
+      "required": true,
+      "description": "Place of marriage"
+    },
+    {
+      "name": "number_of_children",
+      "type": "integer",
+      "required": true,
+      "description": "Number of children under 18"
+    },
+    {
+      "name": "decree_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of decree"
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County of decree"
+    },
+    {
+      "name": "plaintiff_attorney",
+      "type": "string",
+      "required": false,
+      "description": "Plaintiff's attorney"
+    },
+    {
+      "name": "defendant_attorney",
+      "type": "string",
+      "required": false,
+      "description": "Defendant's attorney"
+    }
+  ]
+}

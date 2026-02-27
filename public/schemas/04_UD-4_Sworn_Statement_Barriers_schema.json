@@ -1,0 +1,88 @@
+{
+  "form_id": "UD-4",
+  "form_name": "Sworn Statement of Removal of Barriers to Remarriage",
+  "pdf_file": "04_UD-4_Sworn_Statement_Barriers.pdf",
+  "description": "Sworn statement regarding barriers to remarriage (DRL \u00a7253)",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "declarant_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of person making statement"
+    },
+    {
+      "name": "declarant_is",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Whether declarant is plaintiff or defendant"
+    },
+    {
+      "name": "barriers_status",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "taken_all_steps",
+        "will_take_steps",
+        "no_barriers_exist"
+      ],
+      "description": "Status of barriers to remarriage"
+    },
+    {
+      "name": "state_of_oath",
+      "type": "string",
+      "required": true,
+      "description": "State where oath is taken"
+    },
+    {
+      "name": "county_of_oath",
+      "type": "string",
+      "required": true,
+      "description": "County where oath is taken"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    },
+    {
+      "name": "notary_info",
+      "type": "object",
+      "required": true,
+      "description": "Notary information",
+      "properties": {
+        "notary_name": "string",
+        "commission_expires": "date",
+        "date_sworn": "date"
+      }
+    }
+  ]
+}

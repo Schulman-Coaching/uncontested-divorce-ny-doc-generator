@@ -1,0 +1,118 @@
+{
+  "form_id": "UD-8(3)",
+  "form_name": "Child Support Worksheet",
+  "pdf_file": "08-3_UD-8_Child_Support_Worksheet.pdf",
+  "description": "Worksheet for calculating child support obligations",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "has_children",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether there are children of the marriage under 21"
+    },
+    {
+      "name": "number_of_children",
+      "type": "integer",
+      "required": false,
+      "description": "Number of children under 21"
+    },
+    {
+      "name": "children",
+      "type": "array",
+      "required": false,
+      "description": "List of children",
+      "items": {
+        "name": "string",
+        "date_of_birth": "date",
+        "ssn": "string",
+        "address": "string"
+      }
+    },
+    {
+      "name": "plaintiff_annual_income",
+      "type": "number",
+      "required": true,
+      "description": "Plaintiff's annual income"
+    },
+    {
+      "name": "defendant_annual_income",
+      "type": "number",
+      "required": true,
+      "description": "Defendant's annual income"
+    },
+    {
+      "name": "custodial_parent",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Custodial parent"
+    },
+    {
+      "name": "non_custodial_parent",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "defendant"
+      ],
+      "description": "Non-custodial parent"
+    },
+    {
+      "name": "child_care_expenses",
+      "type": "number",
+      "required": false,
+      "description": "Annual child care expenses"
+    },
+    {
+      "name": "health_insurance_cost",
+      "type": "number",
+      "required": false,
+      "description": "Annual health insurance cost for children"
+    },
+    {
+      "name": "educational_expenses",
+      "type": "number",
+      "required": false,
+      "description": "Annual educational/extraordinary expenses"
+    },
+    {
+      "name": "adjustment_factors_requested",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether adjustment factors should be considered"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "form_id": "UD-7",
+  "form_name": "Affirmation of Defendant",
+  "pdf_file": "07_UD-7_Affirmation_of_Defendant.pdf",
+  "description": "Defendant's affirmation consenting to divorce or waiving rights",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "plaintiff_address",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's full address"
+    },
+    {
+      "name": "defendant_address",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's full address"
+    },
+    {
+      "name": "plaintiff_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's Social Security Number"
+    },
+    {
+      "name": "defendant_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's Social Security Number"
+    },
+    {
+      "name": "defendant_in_military",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether defendant is in military service"
+    },
+    {
+      "name": "defendant_military_waived",
+      "type": "boolean",
+      "required": false,
+      "description": "Whether defendant waived military rights"
+    },
+    {
+      "name": "agrees_to_divorce",
+      "type": "boolean",
+      "required": true,
+      "description": "Defendant agrees to divorce"
+    },
+    {
+      "name": "waives_right_to_answer",
+      "type": "boolean",
+      "required": true,
+      "description": "Defendant waives right to answer"
+    },
+    {
+      "name": "child_support_services",
+      "type": "enum",
+      "required": false,
+      "options": [
+        "apply_for_services",
+        "already_receiving",
+        "not_applying"
+      ],
+      "description": "Child support enforcement services election"
+    },
+    {
+      "name": "guideline_maintenance_acknowledged",
+      "type": "boolean",
+      "required": false,
+      "description": "Acknowledged receipt of Notice of Guideline Maintenance"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    },
+    {
+      "name": "notary_info",
+      "type": "object",
+      "required": true,
+      "description": "Notary information",
+      "properties": {
+        "notary_name": "string",
+        "commission_expires": "date",
+        "date_sworn": "date"
+      }
+    }
+  ]
+}

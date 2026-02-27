@@ -1,0 +1,50 @@
+{
+  "form_id": "DRL_255",
+  "form_name": "DRL 255 Addendum",
+  "pdf_file": "G_DRL_255_Addendum.pdf",
+  "description": "Addendum to Stipulation of Settlement/Agreement regarding health insurance (DRL \u00a7255(2))",
+  "variables": [
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff name"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Defendant name"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Index number"
+    },
+    {
+      "name": "health_insurance_provisions",
+      "type": "string",
+      "required": true,
+      "description": "Health insurance continuation provisions"
+    },
+    {
+      "name": "cobra_acknowledged",
+      "type": "boolean",
+      "required": true,
+      "description": "COBRA rights acknowledged"
+    },
+    {
+      "name": "date_signed_plaintiff",
+      "type": "date",
+      "required": true,
+      "description": "Date signed by plaintiff"
+    },
+    {
+      "name": "date_signed_defendant",
+      "type": "date",
+      "required": true,
+      "description": "Date signed by defendant"
+    }
+  ]
+}

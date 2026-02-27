@@ -1,0 +1,54 @@
+{
+  "form_id": "UD-12",
+  "form_name": "Part 130 Certification",
+  "pdf_file": "12_UD-12_Part_130_Certification.pdf",
+  "description": "Certification under Part 130 of the Rules of Court",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "certifier_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of person certifying"
+    },
+    {
+      "name": "certifier_role",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "plaintiff",
+        "attorney"
+      ],
+      "description": "Role of certifier"
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

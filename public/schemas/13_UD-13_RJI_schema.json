@@ -1,0 +1,86 @@
+{
+  "form_id": "UD-13",
+  "form_name": "Request for Judicial Intervention (RJI)",
+  "pdf_file": "13_UD-13_RJI.pdf",
+  "description": "Request for Judicial Intervention to assign judge",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "date_index_purchased",
+      "type": "date",
+      "required": true,
+      "description": "Date index number purchased"
+    },
+    {
+      "name": "date_summons_filed",
+      "type": "date",
+      "required": true,
+      "description": "Date summons filed"
+    },
+    {
+      "name": "date_rji_filed",
+      "type": "date",
+      "required": true,
+      "description": "Date RJI filed"
+    },
+    {
+      "name": "plaintiff_attorney_name",
+      "type": "string",
+      "required": false,
+      "description": "Plaintiff's attorney name"
+    },
+    {
+      "name": "plaintiff_attorney_firm",
+      "type": "string",
+      "required": false,
+      "description": "Attorney firm name"
+    },
+    {
+      "name": "plaintiff_attorney_address",
+      "type": "string",
+      "required": false,
+      "description": "Attorney address"
+    },
+    {
+      "name": "plaintiff_attorney_phone",
+      "type": "string",
+      "required": false,
+      "description": "Attorney phone"
+    },
+    {
+      "name": "plaintiff_self_represented",
+      "type": "boolean",
+      "required": true,
+      "description": "Whether plaintiff is self-represented"
+    },
+    {
+      "name": "nature_of_action",
+      "type": "string",
+      "required": true,
+      "description": "Nature of judicial intervention sought"
+    }
+  ]
+}

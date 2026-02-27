@@ -1,0 +1,119 @@
+{
+  "form_id": "UD-3",
+  "form_name": "Affirmation of Service",
+  "pdf_file": "03_UD-3_Affirmation_of_Service.pdf",
+  "description": "Affirmation that summons/complaint was properly served on defendant",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "server_name",
+      "type": "string",
+      "required": true,
+      "description": "Name of person who served papers"
+    },
+    {
+      "name": "server_address",
+      "type": "string",
+      "required": true,
+      "description": "Address of server"
+    },
+    {
+      "name": "service_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of service"
+    },
+    {
+      "name": "service_time",
+      "type": "string",
+      "required": true,
+      "description": "Time of service"
+    },
+    {
+      "name": "service_location",
+      "type": "string",
+      "required": true,
+      "description": "Address where service was made"
+    },
+    {
+      "name": "service_method",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "personal_delivery",
+        "suitable_age_person",
+        "nail_and_mail"
+      ],
+      "description": "Method of service"
+    },
+    {
+      "name": "documents_served",
+      "type": "array",
+      "required": true,
+      "description": "List of documents served",
+      "items": {
+        "type": "string"
+      }
+    },
+    {
+      "name": "person_served_description",
+      "type": "object",
+      "required": true,
+      "description": "Physical description of person served",
+      "properties": {
+        "gender": "string",
+        "height": "string",
+        "weight": "string",
+        "age_range": "string",
+        "race": "string",
+        "hair_color": "string"
+      }
+    },
+    {
+      "name": "server_age_over_18",
+      "type": "boolean",
+      "required": true,
+      "description": "Server is over 18"
+    },
+    {
+      "name": "server_not_party",
+      "type": "boolean",
+      "required": true,
+      "description": "Server is not a party to the action"
+    },
+    {
+      "name": "notary_info",
+      "type": "object",
+      "required": true,
+      "description": "Notary information",
+      "properties": {
+        "notary_name": "string",
+        "commission_expires": "date",
+        "date_sworn": "date"
+      }
+    }
+  ]
+}

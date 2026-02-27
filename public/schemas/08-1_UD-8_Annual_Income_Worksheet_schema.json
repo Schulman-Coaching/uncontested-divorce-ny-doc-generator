@@ -1,0 +1,72 @@
+{
+  "form_id": "UD-8(1)",
+  "form_name": "Annual Income Worksheet",
+  "pdf_file": "08-1_UD-8_Annual_Income_Worksheet.pdf",
+  "description": "Worksheet for calculating annual income of both parties",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "plaintiff_income",
+      "type": "object",
+      "required": true,
+      "description": "Plaintiff's income details",
+      "properties": {
+        "gross_income": "number",
+        "investment_income": "number",
+        "gross_total": "number",
+        "fica": "number",
+        "nyc_tax": "number",
+        "yonkers_tax": "number",
+        "maintenance_paid": "number",
+        "child_support_paid": "number",
+        "adjusted_income": "number"
+      }
+    },
+    {
+      "name": "defendant_income",
+      "type": "object",
+      "required": true,
+      "description": "Defendant's income details",
+      "properties": {
+        "gross_income": "number",
+        "investment_income": "number",
+        "gross_total": "number",
+        "fica": "number",
+        "nyc_tax": "number",
+        "yonkers_tax": "number",
+        "maintenance_paid": "number",
+        "child_support_paid": "number",
+        "adjusted_income": "number"
+      }
+    },
+    {
+      "name": "date_signed",
+      "type": "date",
+      "required": true,
+      "description": "Date signed"
+    }
+  ]
+}

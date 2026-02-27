@@ -1,0 +1,110 @@
+{
+  "form_id": "LDSS-5037",
+  "form_name": "Income Withholding Order - Child/Combined Support",
+  "pdf_file": "A2_LDSS-5037_IWO_Child_Support.pdf",
+  "description": "Income Withholding Order for child support or combined child and spousal support (Non-IV-D)",
+  "variables": [
+    {
+      "name": "sender_name",
+      "type": "string",
+      "required": true,
+      "description": "Sender (court/attorney) name"
+    },
+    {
+      "name": "sender_address",
+      "type": "string",
+      "required": true,
+      "description": "Sender address"
+    },
+    {
+      "name": "order_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of IWO"
+    },
+    {
+      "name": "case_id",
+      "type": "string",
+      "required": true,
+      "description": "Court case/order identifier"
+    },
+    {
+      "name": "employee_obligor_name",
+      "type": "string",
+      "required": true,
+      "description": "Employee/Obligor name"
+    },
+    {
+      "name": "employee_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Employee SSN"
+    },
+    {
+      "name": "employer_name",
+      "type": "string",
+      "required": true,
+      "description": "Employer name"
+    },
+    {
+      "name": "employer_address",
+      "type": "string",
+      "required": true,
+      "description": "Employer address"
+    },
+    {
+      "name": "employer_fein",
+      "type": "string",
+      "required": true,
+      "description": "Employer FEIN"
+    },
+    {
+      "name": "current_child_support",
+      "type": "number",
+      "required": false,
+      "description": "Current child support amount per period"
+    },
+    {
+      "name": "current_spousal_support",
+      "type": "number",
+      "required": false,
+      "description": "Current spousal support amount per period"
+    },
+    {
+      "name": "arrears_child_support",
+      "type": "number",
+      "required": false,
+      "description": "Child support arrears"
+    },
+    {
+      "name": "arrears_spousal_support",
+      "type": "number",
+      "required": false,
+      "description": "Spousal support arrears"
+    },
+    {
+      "name": "payment_period",
+      "type": "enum",
+      "required": true,
+      "options": [
+        "weekly",
+        "biweekly",
+        "semimonthly",
+        "monthly"
+      ],
+      "description": "Payment period"
+    },
+    {
+      "name": "payee_name",
+      "type": "string",
+      "required": true,
+      "description": "Payee name"
+    },
+    {
+      "name": "payee_address",
+      "type": "string",
+      "required": true,
+      "description": "Payee/SCU address"
+    }
+  ]
+}

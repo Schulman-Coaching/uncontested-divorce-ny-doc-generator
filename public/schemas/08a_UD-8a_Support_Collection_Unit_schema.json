@@ -1,0 +1,101 @@
+{
+  "form_id": "UD-8a",
+  "form_name": "Support Collection Unit Information Sheet",
+  "pdf_file": "08a_UD-8a_Support_Collection_Unit.pdf",
+  "description": "Information sheet for Support Collection Unit",
+  "variables": [
+    {
+      "name": "county",
+      "type": "string",
+      "required": true,
+      "description": "County where action is filed"
+    },
+    {
+      "name": "index_number",
+      "type": "string",
+      "required": true,
+      "description": "Court Index Number"
+    },
+    {
+      "name": "plaintiff_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Plaintiff"
+    },
+    {
+      "name": "defendant_name",
+      "type": "string",
+      "required": true,
+      "description": "Full name of Defendant"
+    },
+    {
+      "name": "plaintiff_address",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's full address"
+    },
+    {
+      "name": "defendant_address",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's full address"
+    },
+    {
+      "name": "plaintiff_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Plaintiff's Social Security Number"
+    },
+    {
+      "name": "defendant_ssn",
+      "type": "string",
+      "required": true,
+      "description": "Defendant's Social Security Number"
+    },
+    {
+      "name": "plaintiff_dob",
+      "type": "date",
+      "required": true,
+      "description": "Plaintiff's date of birth"
+    },
+    {
+      "name": "defendant_dob",
+      "type": "date",
+      "required": true,
+      "description": "Defendant's date of birth"
+    },
+    {
+      "name": "plaintiff_employer",
+      "type": "object",
+      "required": false,
+      "description": "Plaintiff's employer info",
+      "properties": {
+        "name": "string",
+        "address": "string",
+        "phone": "string"
+      }
+    },
+    {
+      "name": "defendant_employer",
+      "type": "object",
+      "required": false,
+      "description": "Defendant's employer info",
+      "properties": {
+        "name": "string",
+        "address": "string",
+        "phone": "string"
+      }
+    },
+    {
+      "name": "children",
+      "type": "array",
+      "required": true,
+      "description": "Children info for support",
+      "items": {
+        "name": "string",
+        "dob": "date",
+        "ssn": "string"
+      }
+    }
+  ]
+}
